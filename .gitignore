@@ -1,0 +1,33 @@
+# Lingkungan virtual Python
+.venv/
+venv/
+env/
+
+# Cache dan artefak build Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# File sementara sistem operasi & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+~$*.docx
+
+# File soal referensi dosen & laporan UAS (tetap lokal, tidak ikut di-push ke GitHub)
+*.docx
+*.pdf
+
+# Catatan keamanan untuk repositori publik:
+# Folder keys/*.pem dan signatures/*.sig dibiarkan terlacak karena berisi
+# pasangan kunci SIMULASI UAS agar repositori langsung siap diuji setelah git pull.
+# Pada sistem produksi nyata, JANGAN PERNAH menyimpan private key di Git.
+# Jika ingin mengecualikan kunci simulasi di repositori publik, aktifkan baris di bawah
+# (program akan otomatis meregenerasi dataset saat pertama kali dijalankan):
+# keys/*.pem
+# signatures/*.sig

@@ -1,0 +1,18 @@
+# Menjaga integritas byte-per-byte saat pull/clone di Windows, macOS, dan Linux.
+# Konversi CRLF <-> LF pada dokumen bertanda tangan akan mengubah hash SHA-256
+# dan menyebabkan verifikasi RSA-PSS gagal.
+documents/*.txt -text
+keys/*.pem -text
+signatures/*.sig binary
+
+# Skrip launcher sesuai konvensi OS masing-masing
+*.bat text eol=crlf
+*.sh text eol=lf
+
+# Source code dan dokumentasi menggunakan LF konsisten lintas platform
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+requirements.txt text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
